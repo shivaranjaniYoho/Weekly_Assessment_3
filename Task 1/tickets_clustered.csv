@@ -1,0 +1,39 @@
+text,category,Cluster
+My payment was deducted twice,Billing,0
+I need a refund for my order,Billing,0
+Invoice amount is incorrect,Billing,2
+My credit card payment failed,Billing,0
+Please explain my monthly bill,Billing,0
+Unable to download my invoice,Billing,0
+Refund has not been received,Billing,0
+Payment is showing as pending,Billing,2
+My subscription renewal amount is wrong,Billing,2
+Need help with tax on invoice,Billing,0
+Payment failed but money deducted,Billing,0
+Application crashes when I login,Technical,0
+I cannot reset my password page,Technical,0
+Getting error while opening dashboard,Technical,0
+Mobile application is very slow,Technical,2
+Unable to upload my documents,Technical,0
+Server connection is unavailable,Technical,2
+Website shows a blank screen,Technical,0
+Search feature is not working,Technical,2
+Getting an error while saving data,Technical,0
+Notification is not working,Technical,2
+I cannot login to my account,Account,1
+Please update my email address,Account,0
+I want to change my phone number,Account,0
+My account has been locked,Account,1
+How can I delete my account,Account,1
+I forgot my username,Account,0
+My account details are incorrect,Account,1
+Need help changing my profile picture,Account,0
+I cannot access my registered account,Account,1
+Please deactivate my account,Account,1
+Need clarification about late fee,Billing,0
+Printer connection keeps disconnecting,Technical,0
+Please change my account language,Account,1
+Unexpected charge on last invoice,Billing,0
+Dashboard chart is not displaying,Technical,2
+Update my account recovery email,Account,1
+Need a copy of previous invoice,Billing,0
